@@ -1,6 +1,6 @@
 # 拂菻 Feelin 投稿与共创
 
-这里是拂菻（Feelin，https://feelindog.cn）的投稿仓库。任何人都可以 fork 本仓库，用 Pull Request 提交文章；经站长审核合并后，文章会发布到拂菻站，并署名原作者。
+这里是拂菻（ Feelin，[https://feelindog.cn](https://feelindog.cn) ）的投稿仓库。任何人都可以 fork 本仓库，用 Pull Request 提交文章；经站长审核合并后，文章会发布到拂菻站，并署名原作者。
 
 ## 投稿流程
 
